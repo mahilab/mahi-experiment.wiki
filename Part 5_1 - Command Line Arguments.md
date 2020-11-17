@@ -62,7 +62,7 @@ std::string filepath = "data/S" + std::to_string(subject_number) + "_data.csv";
 // Save data using filepath
 ```
 
-Now there is no way that you can forget to change code. Additionally, you can make it so that you never save over previous data based on your implementation of `verify_valid_subject_number()`. This is a much better solution. See the [command line args example](https://github.com/mahilab/mahi-template/blob/main/test/test_command_line_args.cpp) (code also below) in the test diretory for how this could be implemented in practice. It is based on the [options example](https://github.com/mahilab/mahi-util/blob/master/examples/ex_options.cpp) from the mahi-util repository.
+Now there is no way that you can forget to change code. Additionally, you can make it so that you never save over previous data based on your implementation of `verify_valid_subject_number()`. This is a much better solution. See the [command line args example](https://github.com/mahilab/mahi-experiment/blob/main/test/test_command_line_args.cpp) (code also below) in the test diretory for how this could be implemented in practice. It is based on the [options example](https://github.com/mahilab/mahi-util/blob/master/examples/ex_options.cpp) from the mahi-util repository.
 
 ```cpp
 #include<Mahi/Util.hpp>

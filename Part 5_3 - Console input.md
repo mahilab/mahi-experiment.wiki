@@ -8,7 +8,7 @@ There are several ways that you can get input from the user in an experiment. Th
 
 Again, the functions you would need come out of the **mahi-util** library, and similarly to the last section, we can look in the [examples](https://github.com/mahilab/mahi-util/tree/master/examples) folder of the mahi-util library for inspiration. You will find that `ex_keyboard.cpp` has some useful prototypes.
 
-The [example](https://github.com/mahilab/mahi-template/blob/main/test/test_console_input.cpp) I have to interact with a user is below. There are a number of interesting functions here that will likely be new to you. First, see, the comment above the line with `int answer = -1;` which explains the line `while (std::find(response.begin(), response.end(), answer) == response.end()){`. I often don't know how to do something specific, but just find it online somewhere, as I explained. 
+The [example](https://github.com/mahilab/mahi-experiment/blob/main/test/test_console_input.cpp) I have to interact with a user is below. There are a number of interesting functions here that will likely be new to you. First, see, the comment above the line with `int answer = -1;` which explains the line `while (std::find(response.begin(), response.end(), answer) == response.end()){`. I often don't know how to do something specific, but just find it online somewhere, as I explained. 
 
 ```cpp
 #include<Mahi/Util.hpp>

@@ -8,7 +8,7 @@ In the previous example, I showed how you could use get subject data from the co
 
 The functions you would need come out of the **mahi-util** library, and like many components that you may need, I would recommend starting in the [examples](https://github.com/mahilab/mahi-util/tree/master/examples) of the mahi-util library. You will find that `ex_csv.cpp` has everything you will need. See the section labeled *Example 2* for reading from csvs. 
 
-The [example](https://github.com/mahilab/mahi-template/blob/main/test/test_loading_data.cpp) I have to read from a csv file is in the test directory and also shown below. 
+The [example](https://github.com/mahilab/mahi-experiment/blob/main/test/test_loading_data.cpp) I have to read from a csv file is in the test directory and also shown below. 
 
 > **Note**: You may not be familiar with `std::array` which is used here. `std::array` is basically a fixed-size `std::vector`. This is helpful here, because the functions `csv_read_row()` and `csv_read_rows()` will read as much as the size of the container you put in. If you use `std::vector`, you have to fill it with dummy values because it is by default size 0. See [this page](https://www.learncpp.com/cpp-tutorial/6-15-an-introduction-to-stdarray/) for more information on arrays.
 

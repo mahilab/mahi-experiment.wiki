@@ -14,7 +14,7 @@ You might overwrite a previous data file if you have an automatic save on progra
 
 Another suggestion would be to save as many variables as possible. You may not know that you want to analyze some aspect of the data collection until you collect the results. For example, you may not think that you want to look at response times, but you then realize later that some types of inputs have different levels of results, so you want to check response times to see if there were reasons why.
 
-See how to implement some of these features in the [example](https://github.com/mahilab/mahi-template/blob/main/test/test_saving_data.cpp) below.
+See how to implement some of these features in the [example](https://github.com/mahilab/mahi-experiment/blob/main/test/test_saving_data.cpp) below.
 
 
 ```cpp

@@ -36,7 +36,7 @@ while (!done)
     count++
 ```
 
-The [example](https://github.com/mahilab/mahi-template/blob/main/test/test_randomization.cpp) I have to interact with a user is below. I chose the pseudo-pure randomization method for both training and testing in my experiment.
+The [example](https://github.com/mahilab/mahi-experiment/blob/main/test/test_randomization.cpp) I have to interact with a user is below. I chose the pseudo-pure randomization method for both training and testing in my experiment.
 
 ```cpp
 // didnt know how to do this, but found the answer here

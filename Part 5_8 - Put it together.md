@@ -44,4 +44,4 @@ std::array<std::array<int,2>,5> load_data(std::string filepath);
 
 Now, the last thing you need to do is add in the various components of code that we already worked on. I ordered the steps of this tutorial so that it would work well building your experiment in that order. Try adding in the code from the various parts yourself to make sure everything works. So add in the code for command line arguments and adjust things to make sure they will work the experiment. Then add in the loading data code, and make sure everything plays well together, making adjustments as necessary. Do this until all of your code is implemented!
 
-See the [experiment code](https://github.com/mahilab/mahi-template/blob/main/src/experiment.cpp) to see how everything is implemented together.
+See the [experiment code](https://github.com/mahilab/mahi-experiment/blob/main/src/experiment.cpp) to see how everything is implemented together.
