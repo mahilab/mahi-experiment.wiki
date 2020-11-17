@@ -1,4 +1,4 @@
-### Previous: [[Timing Elements|Making an Experiment - Part 5_5 - Timing Elements]]
+### Previous: [[Timing Elements|Part 5_5 - Timing Elements]]
 
 # Collecting Data
 
@@ -85,4 +85,4 @@ int main(int argc, char* argv[]) {
 }
 ```
 
-### Next: [[Saving Data|Making an Experiment - Part 5_7 - Saving Data]] 
+### Next: [[Saving Data|Part 5_7 - Saving Data]] 

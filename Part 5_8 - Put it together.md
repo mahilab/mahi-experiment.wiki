@@ -1,4 +1,4 @@
-### Previous: [[Saving Data|Making an Experiment - Part 5_7 - Saving Data]]
+### Previous: [[Saving Data|Part 5_7 - Saving Data]]
 
 # Putting it together
 

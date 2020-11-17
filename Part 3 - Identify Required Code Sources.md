@@ -1,6 +1,6 @@
-### Previous: [[Making an Experiment - Part 2 - Identify Platform and Hardware|Making an Experiment - Part 2 - Identify Platform and Hardware]]
+### Previous: [[Part 2 - Identify Platform and Hardware|Part 2 - Identify Platform and Hardware]]
 
-# Making an Experiment - Part 3 - Identify Required Code Sources
+# Part 3 - Identify Required Code Sources
 ---
 Just about every experiment you will do will use [mahi-util](https://www.github.com/mahilab/mahi-util), and even many of the other mahi-lib libraries build off of mahi-util.
 
@@ -18,4 +18,4 @@ Then, if look into `Console.hpp`, there are useful functions for interacting wit
 
 Of course, if you didn't find everything you needed here, you could look through several of the other libraries that we have on the github page and see if the functionality you need is there. If you can't find something, remember you can always add it in when you need, or even make your own library if you think it will be reusable in the future.
 
-### Next: [[Making an Experiment - Part 4 - Configure the Environment | Making an Experiment - Part 4 - Configure the Environment]]
+### Next: [[Part 4 - Configure the Environment | Part 4 - Configure the Environment]]

@@ -1,4 +1,4 @@
-### Previous: [[Collecting Data|Making an Experiment - Part 5_6 - Collecting Data]]
+### Previous: [[Collecting Data|Part 5_6 - Collecting Data]]
 
 # Saving Data
 
@@ -94,4 +94,4 @@ int main(int argc, char* argv[]) {
 }
 ```
 
-### Next: [[Put it together|Making an Experiment - Part 5_8 - Put it together]]
+### Next: [[Put it together|Part 5_8 - Put it together]]

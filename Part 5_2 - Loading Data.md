@@ -1,4 +1,4 @@
-### Previous: [[Command Line Arguments|Making an Experiment - Part 5_1 - Command Line Arguments]]
+### Previous: [[Command Line Arguments|Part 5_1 - Command Line Arguments]]
 
 # Loading Data
 
@@ -55,4 +55,4 @@ int main(int argc, char* argv[]) {
 }
 ```
 
-### Next: [[Console input|Making an Experiment - Part 5_3 - Console input]]
+### Next: [[Console input|Part 5_3 - Console input]]

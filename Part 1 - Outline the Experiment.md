@@ -1,4 +1,4 @@
-# Making an Experiment - Part 1 - Outline the Experiment
+# Part 1 - Outline the Experiment
 ---
 We are going to be building a simple experiment using C++ and mahi-libs to show how the whole workflow works and to provide a template for future projects.
 
@@ -34,4 +34,4 @@ Some things to consider:
 - We want a different mapping for every subject, but no mappings should have a presented cue that matches a response cue (i.e. 1 to 1). Because of this, we are going to pseudo-randomize the mappings ahead of time in a csv file for 5 subjects, and we will pick the mapping based on the subject number.
 - The data we want to save is presented cue, response cue, response time, and session (training or testing).
 
-### Next: [[Making an Experiment - Part 2 - Identify Platform and Hardware | Making an Experiment - Part 2 - Identify Platform and Hardware]]
+### Next: [[Part 2 - Identify Platform and Hardware | Part 2 - Identify Platform and Hardware]]

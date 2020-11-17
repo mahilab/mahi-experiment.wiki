@@ -1,6 +1,6 @@
-# Making an Experiment - Part 4 - Configure the Environment
+# Part 4 - Configure the Environment
 
-### Previous: [[Making an Experiment - Part 3 - Identify Required Code Sources | Making an Experiment - Part 3 - Identify Required Code Sources]]
+### Previous: [[Part 3 - Identify Required Code Sources | Part 3 - Identify Required Code Sources]]
 ---
 Now that we know what code bases we will need for this project (just mahi-util), we can set up the environment so that we can easily generate executables and test our work. The general file structure we will use for a project is the following.
 
@@ -86,6 +86,6 @@ target_link_libraries(test_saving_data mahi::util)
 ```
 
 
-### Next: [[Making an Experiment - Part 5 - Write Code | Making an Experiment - Part 5 - Write Code]]
+### Next: [[Part 5 - Write Code | Part 5 - Write Code]]
 
 

@@ -1,4 +1,4 @@
-### Previous: [[Console input|Making an Experiment - Part 5_3 - Console input]]
+### Previous: [[Console input|Part 5_3 - Console input]]
 
 # Randomization
 
@@ -65,4 +65,4 @@ int main(int argc, char* argv[]) {
 }
 ```
 
-### Next: [[Timing Elements|Making an Experiment - Part 5_5 - Timing Elements]]  
+### Next: [[Timing Elements|Part 5_5 - Timing Elements]]  

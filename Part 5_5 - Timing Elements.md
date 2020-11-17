@@ -1,4 +1,4 @@
-### Previous: [[Randomization|Making an Experiment - Part 5_4 - Randomization]]
+### Previous: [[Randomization|Part 5_4 - Randomization]]
 
 # Timing Elements
 
@@ -61,4 +61,4 @@ int main(int argc, char* argv[]) {
 }
 ```
 
-### Next: [[Collecting Data|Making an Experiment - Part 5_6 - Collecting Data]]
+### Next: [[Collecting Data|Part 5_6 - Collecting Data]]

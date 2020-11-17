@@ -1,4 +1,4 @@
-### Previous: [[Making an Experiment - Part 5 - Write Code | Making an Experiment - Part 5 - Write Code]]
+### Previous: [[Part 5 - Write Code | Part 5 - Write Code]]
 
 # Command Line Arguments
 
@@ -98,4 +98,4 @@ int main(int argc, char* argv[]) {
 }
 ```
 
-### Next: [[Loading Data|Making an Experiment - Part 5_2 - Loading Data]] 
+### Next: [[Loading Data|Part 5_2 - Loading Data]] 

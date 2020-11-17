@@ -1,4 +1,4 @@
-### Previous: [[Loading Data|Making an Experiment - Part 5_2 - Loading Data]] 
+### Previous: [[Loading Data|Part 5_2 - Loading Data]] 
 
 # Console Input
 
@@ -82,4 +82,4 @@ int get_key();
 int get_key_nb();
 ```
 
-### Next: [[Randomization|Making an Experiment - Part 5_4 - Randomization]]
+### Next: [[Randomization|Part 5_4 - Randomization]]
