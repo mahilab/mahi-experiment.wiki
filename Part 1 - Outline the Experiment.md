@@ -1,5 +1,3 @@
-### Previous: [[Creating mahi-lib based projects|Creating mahi-lib based projects]]
-
 # Making an Experiment - Part 1 - Outline the Experiment
 ---
 We are going to be building a simple experiment using C++ and mahi-libs to show how the whole workflow works and to provide a template for future projects.
